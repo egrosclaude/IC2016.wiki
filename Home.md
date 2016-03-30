@@ -4,6 +4,7 @@
 - Makefile
 - https://github.com/matbury/mod_revealjs
 - http://deanm.github.com/pre3d
+- https://a.bun.ch/of/slides/ipv6-basics
 
 ## Un problema que me tuvo en jaque
 
