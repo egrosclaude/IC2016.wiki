@@ -3,6 +3,7 @@
 - Minimizar el preview de MathJax
 - Makefile
 - https://github.com/matbury/mod_revealjs
+- http://deanm.github.com/pre3d
 
 ## Un problema que me tuvo en jaque
 
