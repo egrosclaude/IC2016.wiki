@@ -7,6 +7,9 @@
 - https://a.bun.ch/of/slides/ipv6-basics
 - git submodule add https://github.com/hakimel/reveal.js revealjs
 
+## About SMIL SVG animations being deprecated
+- https://www.reddit.com/r/angularjs/comments/3lguuo
+
 ## Un problema que me tuvo en jaque
 
 1. Estoy haciendo material para las clases usando reveal.js (https://github.com/hakimel/reveal.js), un framework para hacer presentaciones HTML.
