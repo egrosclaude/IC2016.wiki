@@ -2,6 +2,7 @@
 ## TODOs
 - Minimizar el preview de MathJax
 - Makefile
+- https://github.com/matbury/mod_revealjs
 
 ## Un problema que me tuvo en jaque
 
