@@ -5,6 +5,7 @@
 - https://github.com/matbury/mod_revealjs
 - http://deanm.github.com/pre3d
 - https://a.bun.ch/of/slides/ipv6-basics
+- git submodule add https://github.com/hakimel/reveal.js revealjs
 
 ## Un problema que me tuvo en jaque
 
