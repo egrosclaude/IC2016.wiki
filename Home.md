@@ -1,5 +1,7 @@
 
-# TODOs, problemas y cosas aprendidas
+## TODOs
+- Minimizar el preview de MathJax
+- Makefile
 
 ## Un problema que me tuvo en jaque
 
